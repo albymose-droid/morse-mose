@@ -1,0 +1,6 @@
+{
+  "name": "Morse Radio Coach",
+  "description": "An offline trainer for amateur radio operators to learn Morse Code, practice signal reception, study ham radio theory, and take exam quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
